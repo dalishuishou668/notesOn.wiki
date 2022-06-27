@@ -4,14 +4,14 @@
 * GET /api/users/:userId/notes - read all notes for a specific user
 
 ## Notebooks
-* GET /api/notebookstebookId - read a single notebook 
-* GET /api/notebookstebookId/notes - read all notes of a single notebook 
+* GET /api/notebooks/notebookId - read a single notebook 
+* GET /api/notebooks/notebookId/notes - read all notes of a single notebook 
 * POST /api/notebooks - create a new notebook
-* PUT /api/notebookstebookId  - edit a notebook
-* DELETE /api/notebookstebookId - delete a notebook
+* PUT /api/notebooks/notebookId  - edit a notebook
+* DELETE /api/notebooks/notebookId - delete a notebook
 
 ## Notes
-* GET /api/noteId - read a single note 
+* GET /api/notes/noteId - read a single note 
 * PPST /api/notes - create a new note
-* PUT /api/notesteId  - edit a note
-* DELETE /api/notesteId - delete a note
+* PUT /api/notes/noteId  - edit a note
+* DELETE /api/notes/noteId - delete a note
