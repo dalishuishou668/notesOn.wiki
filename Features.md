@@ -1,5 +1,5 @@
 # About
-MyNotes lets you manage your notes in a simple way.
+notesOn lets you manage your notes in a simple way.
 
 # Feature lists:
 
@@ -19,5 +19,9 @@ MyNotes lets you manage your notes in a simple way.
 ### 3. Notes
 * Users can add notes.
 * Users can read all their notes.
+* User can read all note from a single notebook.
 * Users can edit a single note.
 * Users can delete their notes.
+
+### 4. Search
+* Users can quickly search their notes and access search results. 
