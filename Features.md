@@ -19,7 +19,7 @@ notesOn lets you manage your notes in a simple way.
 ### 3. Notes
 * Users can add notes.
 * Users can read all their notes.
-* User can read all note from a single notebook.
+* User can read all notes from a single notebook.
 * Users can edit a single note.
 * Users can delete their notes.
 
